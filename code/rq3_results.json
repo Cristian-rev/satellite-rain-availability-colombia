@@ -1,0 +1,80 @@
+{
+ "M_20ev": {
+  "Monter\u00eda|Ku DL 12 GHz|ITU": 14.0,
+  "Monter\u00eda|Ka DL 20 GHz|ITU": 38.0,
+  "Sincelejo|Ku DL 12 GHz|ITU": 14.0,
+  "Sincelejo|Ka DL 20 GHz|ITU": 38.0,
+  "Cartagena|Ku DL 12 GHz|ITU": 13.0,
+  "Cartagena|Ka DL 20 GHz|ITU": 36.0,
+  "Barranquilla|Ku DL 12 GHz|ITU": 12.0,
+  "Barranquilla|Ka DL 20 GHz|ITU": 34.0,
+  "Santa Marta|Ku DL 12 GHz|ITU": 14.0,
+  "Santa Marta|Ka DL 20 GHz|ITU": 40.0,
+  "Riohacha|Ku DL 12 GHz|ITU": 12.0,
+  "Riohacha|Ka DL 20 GHz|ITU": 32.0,
+  "Bogot\u00e1|Ku DL 12 GHz|ITU": 6.0,
+  "Bogot\u00e1|Ka DL 20 GHz|ITU": 16.0,
+  "Monter\u00eda|Ku DL 12 GHz|YLO": 17.0,
+  "Monter\u00eda|Ka DL 20 GHz|YLO": 42.0,
+  "Barranquilla|Ku DL 12 GHz|YLO": 17.0,
+  "Barranquilla|Ka DL 20 GHz|YLO": 38.0,
+  "Bogot\u00e1|Ku DL 12 GHz|YLO": 8.0,
+  "Bogot\u00e1|Ka DL 20 GHz|YLO": 24.0
+ },
+ "M_9999_1p1": {
+  "Monter\u00eda|Ku DL 12 GHz|ITU": 13.381167753296168,
+  "Monter\u00eda|Ka DL 20 GHz|ITU": 36.27704356103388,
+  "Sincelejo|Ku DL 12 GHz|ITU": 12.570815436472689,
+  "Sincelejo|Ka DL 20 GHz|ITU": 33.899273154530434,
+  "Cartagena|Ku DL 12 GHz|ITU": 12.511005393920742,
+  "Cartagena|Ka DL 20 GHz|ITU": 32.40406927069073,
+  "Barranquilla|Ku DL 12 GHz|ITU": 10.742285925215143,
+  "Barranquilla|Ka DL 20 GHz|ITU": 32.53902148096654,
+  "Santa Marta|Ku DL 12 GHz|ITU": 12.986742631597314,
+  "Santa Marta|Ka DL 20 GHz|ITU": 36.05720123899782,
+  "Riohacha|Ku DL 12 GHz|ITU": 10.639377970470667,
+  "Riohacha|Ka DL 20 GHz|ITU": 30.25661282216807,
+  "Bogot\u00e1|Ku DL 12 GHz|ITU": 5.021352839854661,
+  "Bogot\u00e1|Ka DL 20 GHz|ITU": 14.632365996265479,
+  "Monter\u00eda|Ku DL 12 GHz|YLO": 16.642907068685567,
+  "Monter\u00eda|Ka DL 20 GHz|YLO": 39.85172530508837,
+  "Barranquilla|Ku DL 12 GHz|YLO": 15.125841846724965,
+  "Barranquilla|Ka DL 20 GHz|YLO": 36.962465955820605,
+  "Bogot\u00e1|Ku DL 12 GHz|YLO": 7.2336005911515135,
+  "Bogot\u00e1|Ka DL 20 GHz|YLO": 22.430261675448733
+ },
+ "diversity": {
+  "Ku|0km": {
+   "0.05": 7.284464785225619,
+   "0.01": 12.230895918009857
+  },
+  "Ku|5km": {
+   "0.05": 4.664296686538204,
+   "0.01": 8.434178603051631
+  },
+  "Ku|10km": {
+   "0.05": 3.8619772125634837,
+   "0.01": 6.9792092245452535
+  },
+  "Ku|20km": {
+   "0.05": 2.962438305248584,
+   "0.01": 5.3376647816228475
+  },
+  "Ka|0km": {
+   "0.05": 21.935254597382603,
+   "0.01": 34.187860575487726
+  },
+  "Ka|5km": {
+   "0.05": 14.46277889646866,
+   "0.01": 24.95942797627666
+  },
+  "Ka|10km": {
+   "0.05": 12.155005458963451,
+   "0.01": 20.965047669699146
+  },
+  "Ka|20km": {
+   "0.05": 9.518573351902392,
+   "0.01": 16.372736349978638
+  }
+ }
+}

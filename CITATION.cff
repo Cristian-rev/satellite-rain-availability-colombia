@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Code and data for end-to-end availability of Ku- and Ka-band satellite links in the Colombian Caribbean"
+version: 1.0.0
+date-released: 2026-11-30
+license: MIT
+repository-code: "https://github.com/Cristian-rev/satellite-rain-availability-colombia"
+authors:
+  - family-names: Revueltas-Correa
+    given-names: Cristian Camilo
+    orcid: "https://orcid.org/0000-0001-6141-9815"
+    affiliation: "Universidad de Córdoba, Montería, Colombia"
+  - family-names: Macea-Anaya
+    given-names: Mario Ramón
+    orcid: "https://orcid.org/0000-0002-4662-7103"
+    affiliation: "Universidad de Córdoba, Montería, Colombia"
+keywords:
+  - satellite link availability
+  - rain fade
+  - tropical climate
+  - Monte Carlo simulation
+  - ITU-R
